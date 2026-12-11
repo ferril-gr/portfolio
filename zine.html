@@ -12,8 +12,25 @@
 <body>
   <nav><a href="index.html">Home</a><span><a href="index.html#code">Code</a><a href="index.html#play">Play</a><a href="zine.html">Zine</a><a href="about.html">About</a></span></nav>
   <main>
+    <section class="quiz" id="quiz">
+      <p class="label">Game · from the zine</p>
+      <h1>What Pollinator Are You?</h1>
+      <div id="q-box">
+        <p class="small" id="q-count"></p>
+        <p class="q" id="q-text"></p>
+        <div class="opts" id="q-opts"></div>
+      </div>
+      <div id="r-box" hidden>
+        <p class="small" id="r-head"></p>
+        <div id="r-cards"></div>
+        <button class="again" id="again">Play again</button>
+        <p class="credit">Photos: Didier Descouens, Wikimedia Commons, CC BY-SA</p>
+      </div>
+    </section>
+    <script src="quiz.js"></script>
+
     <p class="label">Creative Practice Seminar · Manifesto + Zine</p>
-    <h1>DiWhy?</h1>
+    <h2>DiWhy?</h2>
     <p>A one-sheet A1 zine, printed December 2026. Its tagline: tools are toys being useful. It holds reader submissions of toys and games, a quiz called <i>What Pollinator Are You?</i>, and a guide to the best halal cart in NYC. The sheet folds the other way into a second zine, <i>HARAMCORE</i>.</p>
     <figure class="wide"><img src="img/diwhy-zine.jpg" alt="DiWhy? zine, all pages in reading order"><figcaption>All eight pages in reading order.</figcaption></figure>
   </main>
